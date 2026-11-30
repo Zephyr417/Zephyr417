@@ -1,16 +1,16 @@
 ## 🐱 Hello there 
-I come, I analyze, I conquer charts, I fix my mistakes, I eh... I drink bubble tea.
+I come, I analyze, I conquer charts, I fix my mistakes, I drink bubble tea.
 
 ## 🎮 About Myself 
 ```python
 class Myself:
 	user = 'Ziang Liu'
-   	current_status = 'Recent Graduate From Trinity College Dublin'
-    dream_job = 'Data Analyst'
-    motto = 'Serious at work, Playful at heart, Curious always'
+   	current_status = 'PhD Researcher in Rinn AI'
+    	motto = 'Serious at work, Playful at heart, Curious always'
 
     def education(degree):
         cases = {
+	    "PhD": "PHDM Digital HealthTech, University College Cork",
             "Second Master": "MSc Computational Engineering, Trinity College Dublin",
             "First Master": "MSc Sensor and Imaging Systems, University of Edinburgh",
             "Bachelor": "BEng Opto-electronic Information Technology, Beijing Institute of Technology"
@@ -24,16 +24,16 @@ class Myself:
 
     def hobbies():
         return [
-   			'Playing Dota2',
-            'Listening to music'
-   			'Playing soccer',
-   			'Eating hotpot',
-            'Following my wife’s orders...and they never run out'
+      		'Playing Dota2',
+            	'Listening to music',
+      		'Playing soccer',
+      		'Eating hotpot',
+            	'Drinking Coke',
    		]
 
    def ambitions():
         return [
-            'Become a Data Analyst',
+            'Medical AI Engineer',
             'Design a roguelike game',
             'Learn bartending',
             'Open a bubble tea shop',
