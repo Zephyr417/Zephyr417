@@ -6,11 +6,11 @@ I come, I analyze, I conquer charts, I fix my mistakes, I drink bubble tea.
 class Myself:
 	user = 'Ziang Liu'
    	current_status = 'PhD Researcher in Rinn AI'
-    	motto = 'Serious at work, Playful at heart, Curious always'
+	motto = 'Serious at work, Playful at heart, Curious always'
 
     def education(degree):
         cases = {
-	    "PhD": "PHDM Digital HealthTech, University College Cork",
+	    	"PhD": "PHDM Digital HealthTech, University College Cork",
             "Second Master": "MSc Computational Engineering, Trinity College Dublin",
             "First Master": "MSc Sensor and Imaging Systems, University of Edinburgh",
             "Bachelor": "BEng Opto-electronic Information Technology, Beijing Institute of Technology"
@@ -25,10 +25,10 @@ class Myself:
     def hobbies():
         return [
       		'Playing Dota2',
-            	'Listening to music',
+			'Listening to music',
       		'Playing soccer',
       		'Eating hotpot',
-            	'Drinking Coke',
+			'Drinking Coke',
    		]
 
    def ambitions():
